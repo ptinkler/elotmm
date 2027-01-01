@@ -25,5 +25,5 @@ uv run pytest
 uv run ruff check . && uv run ruff format --check .
 ```
 
-Dependabot opens PRs only for security fixes and GitHub Actions; they merge themselves once the `check`
-status passes.
+Dependabot opens PRs for new versions once they are 14 days old, and for security fixes at once; they merge
+themselves once the `check` status passes.
